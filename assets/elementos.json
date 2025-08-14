@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Servicio de Internet",
+    "descripcion": "Ofrecemos planes de internet de alta velocidad a precios competitivos para tu hogar o negocio.",
+    "urlImagen": "https://picsum.photos/300/200",
+    "mostrarTodo": false
+  },
+  {
+    "id": 2,
+    "titulo": "Mantenimiento de Equipos",
+    "descripcion": "Reparación y mantenimiento de computadores, impresoras y otros dispositivos electrónicos con técnicos calificados.",
+    "urlImagen": "https://picsum.photos/300/201",
+    "mostrarTodo": false
+  },
+  {
+    "id": 3,
+    "titulo": "Diseño Web",
+    "descripcion": "Creamos sitios web modernos, rápidos y optimizados para móviles con enfoque en experiencia de usuario.",
+    "urlImagen": "https://picsum.photos/300/202",
+    "mostrarTodo": false
+  }
+]
